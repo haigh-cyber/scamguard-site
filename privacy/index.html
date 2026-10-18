@@ -3,60 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — ScamTap</title>
-  <meta name="description" content="How ScamTap handles your data: every check runs on your iPhone, and nothing is collected.">
+  <title>Privacy Policy — SpamTap</title>
+  <meta name="description" content="How SpamTap handles your data: every check runs on your iPhone, and we collect nothing.">
   <link rel="icon" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <meta name="theme-color" content="#F3F6F6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1113" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="SpamTap">
+  <meta property="og:description" content="Check any message for scams in one tap, privately on your iPhone.">
+  <meta property="og:image" content="https://haigh-cyber.github.io/scamguard-site/icon.png">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<main>
-  <header class="site">
-    <img src="../icon.png" alt="">
-    <a href="../">ScamTap</a>
-    <nav aria-label="Site">
-      <a href="./" aria-current="page">Privacy</a>
-      <a href="../support/">Support</a>
-    </nav>
-  </header>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <img src="../icon.png" alt="">
+  <a href="../">SpamTap</a>
+  <nav aria-label="Site">
+    <a href="./" aria-current="page">Privacy</a>
+    <a href="../support/">Support</a>
+  </nav>
+</header>
+<main id="content">
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 13 October 2026</p>
+  <p class="updated">Last updated: 18 October 2026</p>
 
   <div class="card">
     <h2>The short version</h2>
     <ul>
-      <li>Every check runs <strong>on your iPhone</strong>. Your messages, screenshots and links are never sent to us or anyone else.</li>
-      <li>ScamTap has <strong>no accounts, no advertising, no analytics and no tracking</strong>.</li>
-      <li>We (the developer) <strong>receive no data</strong> from the app.</li>
+      <li>Every check runs <strong>on your iPhone</strong>. Your messages, screenshots and links are never uploaded to us or anyone else, unless you choose to share one (see "When something leaves your iPhone" below).</li>
+      <li>SpamTap has <strong>no accounts, no advertising, no analytics and no tracking</strong>.</li>
+      <li>We (the developer) <strong>receive nothing</strong> from the app, except an email you choose to send us.</li>
     </ul>
   </div>
 
   <div class="card">
-    <h2>What ScamTap handles, and where it stays</h2>
+    <h2>What SpamTap handles, and where it stays</h2>
     <table>
       <thead><tr><th scope="col">Data</th><th scope="col">What happens to it</th></tr></thead>
       <tbody>
-        <tr><td>Screenshots from Screen Scan, the share sheet or the photo picker</td><td>Read on your iPhone to extract the text, then discarded. Never saved.</td></tr>
-        <tr><td>The camera, when you tap "Scan a QR code"</td><td>Used live to read the QR code, then turned off. No photo or video is taken or saved. The code's contents are checked on your iPhone.</td></tr>
-        <tr><td>Message text you check</td><td>Checked on your iPhone. Saved in your ScamTap history only if "Save message text in history" is on (you can turn it off).</td></tr>
-        <tr><td>Check history (verdicts, reasons, dates)</td><td>Stored on your iPhone and deleted automatically after 30 days by default (7 days, 90 days or never, as you choose). You can delete it any time in Settings.</td></tr>
+        <tr><td>Screenshots from Screen Scan, the share sheet, the photo picker or Visual Intelligence</td><td>Read on your iPhone to extract the text, then discarded. The image is never saved. A Visual Intelligence lookup is only added to your history if you open SpamTap's result.</td></tr>
+        <tr><td>The camera, when you scan a QR code</td><td>Used live to read the QR code, then turned off. No photo or video is taken or saved. The code's contents are checked on your iPhone.</td></tr>
+        <tr><td>Message text you check</td><td>Checked on your iPhone. Saved in your SpamTap history only if "Save message text in history" is on (it is by default; you can turn it off).</td></tr>
+        <tr><td>Check history: the verdict, its reasons, the date, the sender's name or number, and any Apple Intelligence explanation</td><td>Stored on your iPhone and, by default, deleted automatically after 30 days (or 7 days, 90 days or never, as you choose). You can delete one check by swiping it, or all of them in Settings.</td></tr>
         <tr><td>Phone numbers you block</td><td>Stored on your iPhone and given to iOS so it can block calls from them.</td></tr>
+        <tr><td>A contact you pick ("Choose from Contacts")</td><td>SpamTap never reads your address book. iOS shows its own contact picker and gives SpamTap only the number and names of the one contact you pick, which are saved as your Family mode helper or as a trusted sender.</td></tr>
         <tr><td>Family mode helper's name and number</td><td>Stored on your iPhone and used only to pre-fill a text message draft.</td></tr>
-        <tr><td>Trusted senders</td><td>If you choose to trust a sender (a phone number, email address or sender name), it's stored on your iPhone and used only to check their future messages. You can remove it at any time in Settings.</td></tr>
-        <tr><td>"Is this wrong?" corrections</td><td>If you mark a check as wrong, your answer (and the message text, if you choose) is stored on your iPhone. It's only sent if you choose to email it to us, from your own mail app. You can delete corrections at any time in Settings.</td></tr>
-        <tr><td>Scan diagnostics (off by default)</td><td>If you turn this on, the text ScamTap read from recent screen scans (never the image) is kept on your iPhone to help improve accuracy. You can delete it any time.</td></tr>
+        <tr><td>Trusted senders</td><td>If you trust a sender (a phone number, email address or sender name), it's stored on your iPhone and used only to check their future messages. You can remove it at any time in Settings.</td></tr>
+        <tr><td>"Is this wrong?" corrections</td><td>Your answer, the sender, any note you add and (unless you turn it off) the message text are stored on your iPhone. The latest 200 are kept. They're deleted with "Delete all history", or separately in Settings › Accuracy tuning. They're only sent if you choose to email one to us.</td></tr>
+        <tr><td>Scan diagnostics (off by default)</td><td>If you turn this on, the text SpamTap read from recent screenshot checks (never the image), with its sender and verdict, is kept on your iPhone to help improve accuracy. The last 30 are kept, even if "Save message text" is off. You can delete them any time.</td></tr>
       </tbody>
     </table>
-    <p class="muted">This data lives in ScamTap's storage on your iPhone. It's included in your normal iPhone or iCloud backups like other app data, and is deleted when you delete the app.</p>
+    <p class="muted">This data lives in SpamTap's storage on your iPhone. It's included in your normal iPhone or iCloud backups like other app data, and is deleted when you delete the app.</p>
   </div>
 
   <div class="card">
-    <h2>Apple features ScamTap uses</h2>
+    <h2>Apple features SpamTap uses</h2>
     <ul>
-      <li><strong>Text recognition</strong>, <strong>QR code reading</strong> and ScamTap's scam model run entirely on your iPhone.</li>
-      <li><strong>Apple Intelligence</strong> ("Explain in plain English") uses Apple's on-device model.</li>
+      <li><strong>Text recognition</strong>, <strong>QR code reading</strong> and SpamTap's scam models run entirely on your iPhone.</li>
+      <li><strong>Apple Intelligence</strong> ("Explain") uses Apple's on-device model.</li>
+      <li><strong>Visual Intelligence</strong> is Apple's feature. SpamTap checks what you look up on your iPhone; other results Apple shows (such as image search) are covered by Apple's privacy policy.</li>
       <li><strong>Call blocking</strong> uses iOS Call Blocking &amp; Identification; the numbers stay on your device.</li>
-      <li><strong>Shortcuts, widgets and Control Center</strong> pass information between iOS and ScamTap on your iPhone.</li>
+      <li><strong>Shortcuts, Siri, widgets and Control Centre</strong> pass information between iOS and SpamTap on your iPhone.</li>
     </ul>
   </div>
 
@@ -64,24 +73,27 @@
     <h2>When something leaves your iPhone</h2>
     <p>Only when <strong>you</strong> choose to:</p>
     <ul>
-      <li><strong>Family mode's "Ask" button</strong> opens a text message draft to the person you set up. Nothing is sent unless you tap Send in Messages.</li>
-      <li><strong>"Email it to the ScamTap team"</strong> (after "Is this wrong?") opens an email draft in your own mail app. You can edit it, and nothing is sent unless you tap Send.</li>
-      <li><strong>Report to Scamwatch</strong> and <strong>Add the Screen Scan shortcut</strong> open websites in Safari or Shortcuts. Those services have their own privacy policies.</li>
+      <li><strong>Family mode's "Ask" button</strong> opens a text message draft to the person you set up. It includes part of the message (up to 400 characters, with links made unclickable) and the main reason it looks risky. Nothing is sent unless you tap Send in Messages.</li>
+      <li><strong>"Save and email it to the SpamTap team"</strong> (after "Is this wrong?") opens an email draft in your own mail app with the details and, if you chose, the message. You can edit it, and nothing is sent unless you tap Send. We use emailed corrections only to test and improve SpamTap's accuracy.</li>
+      <li><strong>Links and call buttons</strong>, such as Report to Scamwatch, ReportCyber, IDCARE, your bank's number, Help &amp; support and Add the Screen Scan shortcut, open Safari, Phone or Shortcuts. Those services have their own privacy policies.</li>
     </ul>
   </div>
 
   <div class="card">
     <h2>Children</h2>
-    <p>ScamTap is suitable for all ages and does not knowingly collect any information from anyone, including children.</p>
+    <p>SpamTap is suitable for all ages and does not knowingly collect any information from anyone, including children.</p>
   </div>
 
   <div class="card">
     <h2>Changes and contact</h2>
     <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
-    <p>Questions about privacy: <a href="mailto:haighminassian01@gmail.com?subject=ScamTap%20privacy">haighminassian01@gmail.com</a></p>
+    <p>Questions about privacy: <a href="mailto:haighminassian01@gmail.com?subject=SpamTap%20privacy">haighminassian01@gmail.com</a></p>
   </div>
 
-  <footer><p><a href="../">ScamTap</a> · <a href="../support/">Support</a></p></footer>
 </main>
+<footer class="site">
+  <p><a href="../privacy/">Privacy policy</a> · <a href="../support/">Support</a> · <a href="../family-setup/">Family setup guide</a></p>
+  <p>SpamTap is a helpful second opinion, not a guarantee. If you think you've been scammed, contact your bank and <a href="https://www.scamwatch.gov.au/">Scamwatch</a>.</p>
+</footer>
 </body>
 </html>

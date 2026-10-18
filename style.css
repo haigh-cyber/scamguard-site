@@ -1,4 +1,4 @@
-/* ScamGuard site: the app's "calm & friendly" look. Colours meet 4.5:1 contrast in both themes. */
+/* SpamTap site: the app's "calm & friendly" look. Colours meet 4.5:1 contrast in both themes. */
 :root {
   --bg: #F3F6F6;
   --surface: #FFFFFF;
@@ -34,11 +34,17 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 
-main {
+main, header.site, footer.site {
   max-width: 720px;
   margin: 0 auto;
-  padding: 32px 16px 56px;
+  padding-left: 16px;
+  padding-right: 16px;
 }
+main { padding-bottom: 16px; }
+
+/* Visible only when focused with the keyboard. */
+.skip { position: absolute; left: 16px; top: -60px; background: var(--surface); padding: 10px 14px; border-radius: 12px; z-index: 1; }
+.skip:focus { top: 12px; }
 
 a { color: var(--accent); font-weight: 600; }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
@@ -47,14 +53,16 @@ header.site {
   display: flex;
   align-items: center;
   gap: 14px;
+  padding-top: 32px;
   margin-bottom: 28px;
 }
 header.site img { width: 52px; height: 52px; border-radius: 12px; }
-header.site a { color: var(--text); text-decoration: none; font-size: 22px; font-weight: 700; }
+/* Direct child only: the nav links have their own, smaller style. */
+header.site > a { color: var(--text); text-decoration: none; font-size: 22px; font-weight: 700; }
 
 nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; }
-nav a { color: var(--secondary); text-decoration: none; }
-nav a[aria-current="page"] { color: var(--accent); }
+header.site nav a { color: var(--secondary); text-decoration: none; font-weight: 600; }
+header.site nav a[aria-current="page"] { color: var(--accent); }
 
 h1 { font-size: 34px; line-height: 1.2; margin: 0 0 8px; }
 h2 { font-size: 21px; margin: 0 0 10px; }
@@ -98,8 +106,9 @@ th { font-weight: 700; }
   font-weight: 700;
 }
 
-footer { color: var(--secondary); font-size: 14px; text-align: center; margin-top: 40px; }
-footer a { color: var(--secondary); }
+footer.site { color: var(--secondary); font-size: 14px; text-align: center; margin-top: 24px; padding-bottom: 48px; }
+footer.site a { color: var(--secondary); }
+button.button { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
 
 header.site { flex-wrap: wrap; row-gap: 10px; }
 
