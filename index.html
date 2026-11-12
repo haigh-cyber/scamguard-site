@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpamTap — is this a scam? Double-tap to find out</title>
-  <meta name="description" content="SpamTap checks texts, emails, QR codes and phone numbers for scams right where you're reading them — privately, on your iPhone. Built for Australian scams.">
+  <title>SpamTap - is this a scam? Double-tap to find out</title>
+  <meta name="description" content="SpamTap checks texts, emails, QR codes, phone numbers and websites for scams right where you're reading them - privately, on your iPhone. Built for Australian scams.">
   <link rel="icon" href="favicon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <meta name="theme-color" content="#F3F6F6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0B1113" media="(prefers-color-scheme: dark)">
-  <meta property="og:title" content="SpamTap — is this a scam? Double-tap to find out">
+  <meta property="og:title" content="SpamTap - is this a scam? Double-tap to find out">
   <meta property="og:description" content="Check any message for scams in one tap, privately on your iPhone.">
   <meta property="og:image" content="https://spamtap.vercel.app/img/1-check-result.jpg">
   <link rel="stylesheet" href="style.css">
@@ -22,8 +22,11 @@
   <nav aria-label="Site">
     <a href="#how">How it works</a>
     <a href="#features">Features</a>
+    <a href="#safari">Safari</a>
     <a href="#faq">FAQ</a>
     <a href="support/">Support</a>
+    <!-- App Store link: swap in the app's own apps.apple.com/au/app/…/id… address (all three buttons). -->
+    <a class="button nav-cta" href="https://apps.apple.com/au/search?term=SpamTap">Get the app</a>
   </nav>
 </header>
 <main id="content">
@@ -32,9 +35,8 @@
     <div class="hero-text">
       <p class="eyebrow">For iPhone · Built for Australian scams</p>
       <h1 id="hero-title">Is this a scam?<br><span class="accent">Double-tap to find out.</span></h1>
-      <p class="lede">SpamTap checks texts, emails, QR codes and phone numbers right where you're reading them — and tells you why, in plain words. Every check stays on your iPhone.</p>
+      <p class="lede">SpamTap checks texts, emails, QR codes, phone numbers and websites right where you're reading them - and tells you why, in plain words. Every check stays on your iPhone.</p>
       <div class="cta">
-        <!-- App Store link: swap in the app's own apps.apple.com/au/app/…/id… address (both buttons). -->
         <a class="button store" href="https://apps.apple.com/au/search?term=SpamTap">
           <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m6 10 6 6 6-6"/><path d="M5 21h14"/></svg>
           Get SpamTap on the App Store
@@ -48,29 +50,39 @@
         <li>No ads or tracking</li>
       </ul>
     </div>
-    <div class="hero-phones" aria-hidden="true">
-      <div class="phone back"><img src="img/2-qr-code.jpg" alt="" width="330" height="717" loading="eager"></div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="halo"></div>
+      <div class="phone back"><img src="img/0-home.jpg" alt="" width="330" height="717" loading="eager"></div>
       <div class="phone front"><img src="img/1-check-result.jpg" alt="" width="330" height="717" loading="eager"></div>
+      <div class="float float-verdict">
+        <span class="mark scam"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span>
+        <span><strong>Fake site stopped</strong><small>In Safari, before it opened</small></span>
+      </div>
+      <div class="float float-private">
+        <span class="mark calm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+        <span><strong>Checked on your iPhone</strong><small>Nothing is uploaded</small></span>
+      </div>
     </div>
   </section>
 
   <section id="how" class="section" aria-labelledby="how-title">
     <h2 id="how-title" class="section-title">How it works</h2>
+    <p class="section-lede">Set it up once, in about two minutes. After that it's one gesture.</p>
     <ol class="steps-row">
       <li class="card">
         <span class="step-num" aria-hidden="true">1</span>
         <h3>Open the message</h3>
-        <p>A text, an email, a WhatsApp chat — whatever looks off.</p>
+        <p>A text, an email, a WhatsApp chat - whatever looks off.</p>
       </li>
       <li class="card">
         <span class="step-num" aria-hidden="true">2</span>
         <h3>Double-tap the back of your iPhone</h3>
-        <p>Set it up once with Back Tap or the Action Button. No copying, no switching apps.</p>
+        <p>Back Tap or the Action Button runs Screen Scan. No copying, no switching apps.</p>
       </li>
       <li class="card">
         <span class="step-num" aria-hidden="true">3</span>
         <h3>Get a clear answer</h3>
-        <p><strong>Likely scam</strong>, <strong>Be careful</strong> or <strong>No scam signs found</strong> — with the reasons why, right over the message.</p>
+        <p><strong>Likely scam</strong>, <strong>Be careful</strong> or <strong>No scam signs found</strong> - with the reasons why, right over the message.</p>
       </li>
     </ol>
   </section>
@@ -91,9 +103,15 @@
           <p class="from" id="demo-from"></p>
           <p class="bubble" id="demo-text"></p>
         </div>
-        <div class="verdict" id="demo-verdict" aria-live="polite">
-          <div class="band" id="demo-band"></div>
-          <div class="body">
+        <div class="result" id="demo-verdict" aria-live="polite">
+          <div class="result-head">
+            <span class="mark" id="demo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path id="demo-glyph" d="M7 7l10 10M17 7L7 17"/></svg></span>
+            <div>
+              <p class="result-title" id="demo-title"></p>
+              <p class="result-lead" id="demo-lead"></p>
+            </div>
+          </div>
+          <div class="result-body">
             <ul class="reasons" id="demo-reasons"></ul>
             <p class="muted advice" id="demo-advice"></p>
           </div>
@@ -105,40 +123,97 @@
 
   <section id="features" class="section" aria-labelledby="features-title">
     <h2 id="features-title" class="section-title">Knows the scams Australians actually get</h2>
-    <div class="feature">
-      <div class="feature-text">
-        <h3>Sees through fake links</h3>
-        <p>Fake Linkt and toll notices, AusPost fees, myGov refunds, bank alerts. SpamTap shows where a link really goes — “Goes to linkt-au-pay.com, not linkt.com.au” — and catches look-alike spellings, redirects and shortened links.</p>
-      </div>
-      <div class="phone small"><img src="img/1-check-result.jpg" alt="SpamTap showing a toll text as a likely scam: the link goes to linkt-au-pay.com, not linkt.com.au" width="330" height="717" loading="lazy"></div>
+    <p class="section-lede">Fake tolls, parcel fees, myGov refunds, bank alerts, “Hi Mum” texts and Marketplace buyers.</p>
+
+    <div class="bento">
+      <article class="tile span-4 with-phone">
+        <div class="tile-text">
+          <h3>Sees through fake links</h3>
+          <p>SpamTap shows where a link really goes - “Goes to linkt-au-pay.com, not linkt.com.au” - and catches look-alike spellings, redirects and shortened links.</p>
+        </div>
+        <div class="phone peek"><img src="img/1-check-result.jpg" alt="SpamTap showing a toll text as a likely scam: the link goes to linkt-au-pay.com, not linkt.com.au" width="330" height="717" loading="lazy"></div>
+      </article>
+
+      <article class="tile span-2 with-phone stack">
+        <div class="tile-text">
+          <h3>Checks QR codes first</h3>
+          <p>Fake stickers on parking meters lead to copycat payment sites. See what a code does before anything opens.</p>
+        </div>
+        <div class="phone peek"><img src="img/2-qr-code.jpg" alt="SpamTap showing a parking-meter QR code that opens paybyphone-au.com, flagged as a likely scam" width="330" height="717" loading="lazy"></div>
+      </article>
+
+      <article id="safari" class="tile span-6 safari">
+        <div class="tile-text">
+          <p class="tag">New</p>
+          <h3>Stops fake sites in Safari</h3>
+          <p>If you do tap a bad link, SpamTap stops look-alike bank, toll and parcel sites before they open - and says who the site is pretending to be.</p>
+          <ul class="ticks">
+            <li>Points you to the real site instead.</li>
+            <li>“Open anyway” if the site is genuine.</li>
+            <li>Not sure about a page? Tap SpamTap in Safari's menu to check it.</li>
+          </ul>
+        </div>
+        <div class="browser" role="img" aria-label="Safari showing SpamTap's warning: SpamTap stopped this page. This address imitates Linkt, but it isn't their site. The real site is linkt.com.au.">
+          <div class="browser-bar"><span class="lock"></span>linkt-au-pay.com</div>
+          <div class="warning">
+            <div class="warning-head">
+              <span class="mark scam"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span>
+              <div>
+                <p class="result-title">SpamTap stopped this page</p>
+                <p class="result-lead">This address imitates Linkt, but it isn't their site.</p>
+              </div>
+            </div>
+            <div class="warning-body">
+              <p class="pill-line">linkt-au-pay.com</p>
+              <p>The real site is linkt.com.au.</p>
+              <span class="mock-button primary">Go back</span>
+              <span class="mock-button secondary">Open linkt.com.au instead</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="tile span-2 with-phone stack">
+        <div class="tile-text">
+          <h3>Learn the tricks</h3>
+          <p>Short lessons with the warning signs highlighted, then a “Scam or not?” quiz.</p>
+        </div>
+        <div class="phone peek"><img src="img/7-quiz.jpg" alt="SpamTap's Scam or not quiz: a parcel text marked as a scam, with the reason" width="330" height="717" loading="lazy"></div>
+      </article>
+
+      <article class="tile span-2 with-phone stack">
+        <div class="tile-text">
+          <h3>Already replied or paid?</h3>
+          <p>A calm, step-by-step guide, with one-tap calls to your bank and IDCARE.</p>
+        </div>
+        <div class="phone peek"><img src="img/4-help.jpg" alt="SpamTap's help screen: call your bank now, with buttons for CommBank, NAB, ANZ and Westpac" width="330" height="717" loading="lazy"></div>
+      </article>
+
+      <article class="tile span-2 with-phone stack">
+        <div class="tile-text">
+          <h3>Family mode for parents</h3>
+          <p>One simple screen, big plain answers, and an “Ask” button that drafts a text to you. <a href="family-setup/">Setup guide</a></p>
+        </div>
+        <div class="phone peek"><img src="img/5-family.jpg" alt="SpamTap's Family mode: a big Likely scam answer and an Ask Sam button" width="330" height="717" loading="lazy"></div>
+      </article>
     </div>
-    <div class="feature flip">
-      <div class="feature-text">
-        <h3>Checks QR codes before you scan</h3>
-        <p>Fake stickers on parking meters and “scan to pay” signs lead to copycat payment sites. Scan the code in SpamTap and see what it does before anything opens.</p>
+
+    <div class="protect">
+      <div class="protect-text">
+        <h3>See that you're protected</h3>
+        <p>Settings shows the three things that protect you outside the app, whether each is working, and the one button that fixes it if not.</p>
       </div>
-      <div class="phone small"><img src="img/2-qr-code.jpg" alt="SpamTap showing a parking-meter QR code that opens paybyphone-au.com, flagged as a likely scam" width="330" height="717" loading="lazy"></div>
-    </div>
-    <div class="feature">
-      <div class="feature-text">
-        <h3>Learn the tricks</h3>
-        <p>Short lessons on the common scams, each with a real-looking example and its warning signs highlighted — then a “Scam or not?” quiz to test yourself.</p>
+      <div class="protect-card" role="img" aria-label="SpamTap's protection card: You're protected. Screen Scan working, used today. Call blocking on. Safari protection working, stopped 3 fake sites.">
+        <div class="protect-head">
+          <span class="ring"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.4 8.5-7 10-3.6-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span>
+          <div><strong>You're protected</strong><small>Screen Scan, Call blocking and Safari protection are all working.</small></div>
+        </div>
+        <ul>
+          <li><strong>Screen Scan</strong><span>Working · used today</span></li>
+          <li><strong>Call blocking</strong><span>On · 2 blocked</span></li>
+          <li><strong>Safari protection</strong><span>Working · stopped 3 fake sites</span></li>
+        </ul>
       </div>
-      <div class="phone small"><img src="img/3-learn.jpg" alt="A SpamTap lesson on unpaid toll texts, with the warning signs highlighted" width="330" height="717" loading="lazy"></div>
-    </div>
-    <div class="feature flip">
-      <div class="feature-text">
-        <h3>Already replied or paid?</h3>
-        <p>A calm, step-by-step guide for what to do right now, with one-tap calls to your bank, IDCARE and Lifeline, and links to report it.</p>
-      </div>
-      <div class="phone small"><img src="img/4-help.jpg" alt="SpamTap's help screen: call your bank now, with buttons for CommBank, NAB, ANZ and Westpac" width="330" height="717" loading="lazy"></div>
-    </div>
-    <div class="feature">
-      <div class="feature-text">
-        <h3>Family mode for parents</h3>
-        <p>One simple screen with big, plain answers — and an “Ask” button that drafts a text to you when something looks wrong. They stay in control: nothing is sent unless they tap Send. <a href="family-setup/">Printable setup guide</a></p>
-      </div>
-      <div class="phone small"><img src="img/5-family.jpg" alt="SpamTap's Family mode: a big Likely scam answer and an Ask Sam button" width="330" height="717" loading="lazy"></div>
     </div>
 
     <h3 class="more-title">And more ways to check</h3>
@@ -154,13 +229,57 @@
 
   <section class="section privacy-band" aria-labelledby="privacy-title">
     <div class="card">
-      <h2 id="privacy-title">Your messages stay on your iPhone</h2>
+      <h2 id="privacy-title">Private by design</h2>
+      <ul class="nos" aria-label="What SpamTap doesn't have">
+        <li><span>No</span> accounts</li>
+        <li><span>No</span> ads</li>
+        <li><span>No</span> tracking</li>
+        <li><span>No</span> uploads</li>
+      </ul>
       <ul class="ticks">
         <li>Every check runs on your iPhone. Messages, screenshots and links are never uploaded.</li>
-        <li>No accounts, no ads, no analytics, no tracking.</li>
         <li>Screenshots are read and thrown away. You choose whether the text is kept in your history.</li>
+        <li>Safari protection looks only at a page's address, on your iPhone. It looks further only when you ask it to check a page.</li>
       </ul>
       <p><a href="privacy/">Read the privacy policy</a></p>
+    </div>
+  </section>
+
+  <section id="faq" class="section" aria-labelledby="faq-title">
+    <h2 id="faq-title" class="section-title">Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Does SpamTap read my messages?</summary>
+        <p>No. iPhones don't let any app read your texts or emails. SpamTap only checks what you show it - by double-tapping, pasting, sharing or scanning - and it does that on your iPhone.</p>
+      </details>
+      <details>
+        <summary>What does Safari protection see?</summary>
+        <p>It's optional. When it's on, SpamTap compares the address of each page you open with its list of look-alike patterns, on your iPhone. It doesn't read what's on the page unless you tap SpamTap in Safari to check that page, and it never saves or sends the sites you visit. iOS describes this permission in broad terms (“read and alter web pages”) because every Safari extension that acts on pages is given the same access.</p>
+      </details>
+      <details>
+        <summary>It stopped a site that's genuine. What do I do?</summary>
+        <p>On the warning, tap “I'm sure this site is genuine”, then “Open anyway”. SpamTap lets that site through for a day. Please <a href="support/">tell us</a> which site it was so we can fix it.</p>
+      </details>
+      <details>
+        <summary>Can it be wrong?</summary>
+        <p>Yes - it's a helpful second opinion, not a guarantee. It can miss brand-new scams and occasionally warns about a genuine message or site. If a result looks wrong, tap “Is this wrong?” to correct it. When in doubt, contact the company using a number or app you already trust.</p>
+      </details>
+      <details>
+        <summary>Which iPhones does it work on?</summary>
+        <p>Any iPhone that runs iOS 18 or later (iPhone XS, XR and newer). Checking with Visual Intelligence needs an iPhone with Apple Intelligence, such as iPhone 15 Pro and newer.</p>
+      </details>
+      <details>
+        <summary>Does it work outside Australia?</summary>
+        <p>Yes. It knows Australian brands and scams best - tolls, AusPost, myGov, the ATO, the big banks - but fake links, QR codes, “Hi Mum” texts and most other tricks look the same everywhere.</p>
+      </details>
+      <details>
+        <summary>Does it cost anything?</summary>
+        <p>No. SpamTap is free, with no ads and no in-app purchases.</p>
+      </details>
+      <details>
+        <summary>I think I've been scammed. What now?</summary>
+        <p>Call your bank straight away using the number on your card, then report it to <a href="https://www.scamwatch.gov.au/report-a-scam">Scamwatch</a>. For identity theft, <a href="https://www.idcare.org/">IDCARE</a> offers free support. If you're struggling, Lifeline is there 24/7 on 13 11 14.</p>
+      </details>
     </div>
   </section>
 
@@ -172,36 +291,6 @@
         <p>Free on the App Store for iPhone. Set up Screen Scan in about two minutes.</p>
       </div>
       <a class="button store" href="https://apps.apple.com/au/search?term=SpamTap">Get SpamTap</a>
-    </div>
-  </section>
-
-  <section id="faq" class="section" aria-labelledby="faq-title">
-    <h2 id="faq-title" class="section-title">Questions</h2>
-    <div class="faq">
-      <details>
-        <summary>Does SpamTap read my messages?</summary>
-        <p>No. iPhones don't let any app read your texts or emails. SpamTap only checks what you show it — by double-tapping, pasting, sharing or scanning — and it does that on your iPhone.</p>
-      </details>
-      <details>
-        <summary>Can it be wrong?</summary>
-        <p>Yes — it's a helpful second opinion, not a guarantee. It can miss brand-new scams and occasionally warns about a genuine message. If a result looks wrong, tap “Is this wrong?” to correct it. When in doubt, contact the company using a number or app you already trust.</p>
-      </details>
-      <details>
-        <summary>Which iPhones does it work on?</summary>
-        <p>Any iPhone that runs iOS 18 or later (iPhone XS, XR and newer). Checking with Visual Intelligence needs an iPhone with Apple Intelligence, such as iPhone 15 Pro and newer.</p>
-      </details>
-      <details>
-        <summary>Does it work outside Australia?</summary>
-        <p>Yes. It knows Australian brands and scams best — tolls, AusPost, myGov, the ATO, the big banks — but fake links, QR codes, “Hi Mum” texts and most other tricks look the same everywhere.</p>
-      </details>
-      <details>
-        <summary>Does it cost anything?</summary>
-        <p>No. SpamTap is free, with no ads and no in-app purchases.</p>
-      </details>
-      <details>
-        <summary>I think I've been scammed. What now?</summary>
-        <p>Call your bank straight away using the number on your card, then report it to <a href="https://www.scamwatch.gov.au/report-a-scam">Scamwatch</a>. For identity theft, <a href="https://www.idcare.org/">IDCARE</a> offers free support. If you're struggling, Lifeline is there 24/7 on 13 11 14.</p>
-      </details>
     </div>
   </section>
 
@@ -219,24 +308,27 @@
     { from: "AusPost", text: "Australia Post: Your parcel from Kmart is out for delivery today. Track it at auspost.com.au/mypost/track",
       level: "safe", title: "No scam signs found", reasons: ["Link goes to the official auspost.com.au"] },
     { from: "+61 491 570 157", text: "Hi Mum, I dropped my phone so this is my new number. Can you help me pay a bill today? I'll pay you back",
-      level: "scam", title: "Likely scam", reasons: ["“Family member on a new number” — the Hi Mum scam", "Wording is similar to known scams"] },
+      level: "scam", title: "Likely scam", reasons: ["“Family member on a new number” - the Hi Mum scam", "Wording is similar to known scams"] },
     { from: "+61 491 570 158", text: "Your PayID transfer is pending. To receive the $850 you must first upgrade to a business account for $150.",
-      level: "scam", title: "Likely scam", reasons: ["Fake PayID “upgrade fee” — a common Marketplace scam", "Says a PayID payment is held until you act"] },
+      level: "scam", title: "Likely scam", reasons: ["Fake PayID “upgrade fee” - a common Marketplace scam", "Says a PayID payment is held until you act"] },
     { from: "Jess", text: "Running 10 min late, grab us a table?",
       level: "safe", title: "No scam signs found", reasons: [] },
   ];
   const chips = document.querySelectorAll(".chip");
   function show(index) {
     const s = samples[index];
+    const scam = s.level === "scam";
     document.getElementById("demo-from").textContent = s.from;
     document.getElementById("demo-text").textContent = s.text;
-    const band = document.getElementById("demo-band");
-    band.textContent = (s.level === "scam" ? "✕  " : "✓  ") + s.title;
-    document.getElementById("demo-verdict").className = "verdict " + s.level;
+    document.getElementById("demo-verdict").className = "result " + s.level;
+    document.getElementById("demo-mark").className = "mark " + s.level;
+    document.getElementById("demo-glyph").setAttribute("d", scam ? "M7 7l10 10M17 7L7 17" : "M6 12.5l4 4 8-9");
+    document.getElementById("demo-title").textContent = s.title;
+    // The same lines the app shows under each kind of answer.
+    document.getElementById("demo-lead").textContent = scam ? "Don't reply, tap links or pay." : "Still be wary of anything unexpected.";
     const list = document.getElementById("demo-reasons");
     list.replaceChildren(...s.reasons.map(r => { const li = document.createElement("li"); li.textContent = r; return li; }));
-    // The same advice line the app shows under each kind of answer.
-    document.getElementById("demo-advice").textContent = s.level === "scam"
+    document.getElementById("demo-advice").textContent = scam
       ? "Don't reply or tap its links. If it came by text, tap “Report Junk” under it in Messages."
       : "SpamTap can miss new scams. Never share codes or pay from a message you weren't expecting.";
     chips.forEach(c => c.setAttribute("aria-pressed", String(Number(c.dataset.sample) === index)));
