@@ -220,6 +220,73 @@ header.site nav a.nav-cta:hover { filter: brightness(1.08); }
 .section-title { font-size: 38px; letter-spacing: -0.02em; line-height: 1.12; margin: 0 0 10px; text-align: center; }
 .section-lede { color: var(--secondary); text-align: center; margin: 0 auto 28px; max-width: 36em; font-size: 18px; }
 
+/* "Works in the app you're already in": the answer, drawn over a text, an email and a chat. */
+.anywhere {
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center;
+  padding: 40px; border-radius: 28px; border: 1px solid var(--hairline);
+  background: linear-gradient(135deg, var(--brand-wash), transparent 62%), var(--surface);
+}
+.anywhere h2 { font-size: 40px; letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 12px; text-wrap: balance; }
+.anywhere-lede { font-size: 19px; color: var(--secondary); margin: 0 0 24px; }
+.works-label { font-size: 15px; font-weight: 700; margin: 0 0 10px; }
+.app-list { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+.app-list li { background: var(--surface); border: 1px solid var(--hairline); border-radius: 999px; padding: 7px 14px; font-weight: 700; font-size: 15px; }
+.app-list li.more { background: transparent; border-style: dashed; color: var(--secondary); }
+.anywhere .fine { font-size: 14px; color: var(--secondary); margin: 0; }
+
+.anywhere-demo { display: grid; justify-items: center; gap: 18px; }
+.anywhere-demo .chips { margin: 0; justify-content: center; }
+.anywhere-demo .chip { background: var(--surface); box-shadow: inset 0 0 0 1px var(--hairline); }
+.anywhere-demo .chip[aria-pressed="true"] { background: var(--fill); box-shadow: none; }
+.scene-phone { width: 290px; max-width: 100%; }
+.screen { position: relative; aspect-ratio: 330 / 717; border-radius: 38px; overflow: hidden; background: var(--bg); font-size: 13px; line-height: 1.35; }
+.scene { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.scene[hidden] { display: none; }
+.scene-bar {
+  display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 30px 14px 9px;
+  background: var(--surface); border-bottom: 1px solid var(--hairline); color: var(--secondary); font-size: 12px; font-weight: 700;
+}
+.scene-bar.left { align-items: flex-start; color: var(--accent); font-size: 14px; padding-bottom: 12px; }
+.scene-bar.left::before { content: "‹ "; }
+.scene-bar.left { flex-direction: row; gap: 0; }
+.avatar { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--inset); }
+.scene-body { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding: 14px 12px; }
+.msg { margin: 0; max-width: 88%; background: var(--inset); border-radius: 17px 17px 17px 5px; padding: 9px 12px; }
+.scene-input { flex: none; height: 32px; margin: 0 12px 18px; border-radius: 999px; border: 1px solid var(--hairline); background: var(--surface); }
+.scene.chat .scene-body { background: var(--brand-wash); }
+.scene.chat .scene-input { margin-top: -1px; }
+.scene.chat .msg { background: var(--surface); }
+.scene.chat { background: var(--brand-wash); }
+.scene.mail { background: var(--surface); }
+.email { padding: 0 4px 26px; }
+.email p { margin: 0; }
+.email-subject { font-size: 17px; font-weight: 800; line-height: 1.2; }
+.email .email-from { display: flex; align-items: center; gap: 9px; margin: 12px 0; }
+.email-from strong { display: block; }
+.email-from small { color: var(--secondary); font-size: 12px; }
+
+/* SpamTap's card, as it appears over the app you're in. */
+.snip {
+  position: absolute; z-index: 1; top: 12px; left: 8px; right: 8px; overflow: hidden;
+  background: var(--surface); border: 1px solid var(--hairline); border-radius: 22px;
+  box-shadow: 0 16px 32px rgba(8, 40, 40, 0.22);
+}
+.snip-head { display: flex; align-items: flex-start; gap: 9px; padding: 12px 12px 9px; background: linear-gradient(var(--scam-wash), transparent); }
+.snip-head p { margin: 0; }
+.snip-title { font-size: 16px; font-weight: 800; line-height: 1.2; color: var(--scam-text); }
+.snip-lead { font-size: 12px; font-weight: 600; }
+.snip-brand { margin-left: auto; font-size: 11px; font-weight: 700; color: var(--secondary); }
+.snip-reasons { list-style: none; margin: 0; padding: 0 12px 2px; }
+.snip-reasons li { position: relative; padding-left: 21px; margin-bottom: 6px; font-size: 12.5px; }
+.snip-reasons li::before {
+  content: "!"; position: absolute; left: 0; top: 1px; width: 15px; height: 15px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--scam-text); color: var(--surface); font-size: 10px; font-weight: 800;
+}
+.snip-more { margin: 0; padding: 0 12px 6px 33px; font-size: 11.5px; font-weight: 700; color: var(--secondary); }
+.snip-actions { display: flex; gap: 6px; padding: 5px 12px 12px; }
+.snip-actions span { flex: 1; text-align: center; border-radius: 999px; padding: 8px; font-size: 12.5px; font-weight: 700; background: var(--inset); }
+.snip-actions span.accent { background: var(--brand-wash); color: var(--accent); }
+
 .steps-row { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .steps-row .card { margin: 0; padding: 24px; box-shadow: none; border: 1px solid var(--hairline); }
 .steps-row h3 { font-size: 20px; margin: 14px 0 6px; }
@@ -270,7 +337,7 @@ header.site nav a.nav-cta:hover { filter: brightness(1.08); }
 .span-6 { grid-column: span 6; }
 .tile h3 { font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 8px; }
 .tile p { margin: 0; color: var(--secondary); }
-.tile .tag {
+.tile .tag, .anywhere .tag {
   display: inline-block; background: var(--brand-wash); color: var(--accent); font-size: 13px; font-weight: 800;
   border-radius: 999px; padding: 4px 12px; margin: 0 0 12px;
 }
@@ -373,6 +440,11 @@ header.site nav a.nav-cta:hover { filter: brightness(1.08); }
 .get-band p { margin: 0; color: var(--secondary); }
 .get-band .button { margin-left: auto; flex: none; }
 
+/* Narrow laptops and split windows: keep the phones clear of the words. */
+@media (min-width: 961px) and (max-width: 1140px) {
+  .hero h1 { font-size: 46px; }
+  .hero-art { transform: scale(0.8); transform-origin: right center; }
+}
 @media (max-width: 960px) {
   body.landing header.site nav a:not(.nav-cta) { display: none; }
   body.landing header.site nav { width: auto; margin-left: auto; }
@@ -392,6 +464,8 @@ header.site nav a.nav-cta:hover { filter: brightness(1.08); }
   .tile.with-phone .tile-text { align-self: start; }
   .tile.with-phone .phone, .tile.with-phone.stack .phone { width: 220px; margin: 0 auto; }
   .tile.safari, .protect { grid-template-columns: 1fr; gap: 24px; padding: 28px; }
+  .anywhere { grid-template-columns: 1fr; gap: 32px; padding: 28px; }
+  .anywhere h2 { font-size: 30px; }
   .section-title { font-size: 30px; }
   .nos { grid-template-columns: repeat(2, auto); font-size: 24px; }
   .get-band .card { flex-direction: column; align-items: flex-start; }
@@ -410,6 +484,7 @@ header.site nav a.nav-cta:hover { filter: brightness(1.08); }
   .float-verdict { top: 200px; }
   .float-private { top: 330px; }
   .tile { padding: 22px; }
+  .anywhere { padding: 22px; }
   .tile.safari h3 { font-size: 26px; }
   .button.store, .button.ghost { width: 100%; justify-content: center; text-align: center; }
 }

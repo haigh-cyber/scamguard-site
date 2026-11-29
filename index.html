@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SpamTap - is this a scam? Double-tap to find out</title>
-  <meta name="description" content="SpamTap checks texts, emails, QR codes, phone numbers and websites for scams right where you're reading them - privately, on your iPhone. Built for Australian scams.">
+  <meta name="description" content="Double-tap the back of your iPhone to check any text, email or chat for scams, in the app you're reading it in. Private, on your iPhone. Built for Australian scams.">
   <link rel="icon" href="favicon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <meta name="theme-color" content="#F3F6F6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0B1113" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="SpamTap - is this a scam? Double-tap to find out">
-  <meta property="og:description" content="Check any message for scams in one tap, privately on your iPhone.">
+  <meta property="og:description" content="Double-tap to check a message for scams in any app, without opening SpamTap. Private, on your iPhone.">
   <meta property="og:image" content="https://spamtap.vercel.app/img/1-check-result.jpg">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -20,6 +20,7 @@
   <img src="icon.png" alt="">
   <a href="./">SpamTap</a>
   <nav aria-label="Site">
+    <a href="#anywhere">Any app</a>
     <a href="#how">How it works</a>
     <a href="#features">Features</a>
     <a href="#safari">Safari</a>
@@ -35,7 +36,7 @@
     <div class="hero-text">
       <p class="eyebrow">For iPhone · Built for Australian scams</p>
       <h1 id="hero-title">Is this a scam?<br><span class="accent">Double-tap to find out.</span></h1>
-      <p class="lede">SpamTap checks texts, emails, QR codes, phone numbers and websites right where you're reading them - and tells you why, in plain words. Every check stays on your iPhone.</p>
+      <p class="lede">Double-tap the back of your iPhone in Messages, Mail, WhatsApp or almost any other app. SpamTap checks the message on your screen and tells you why, in plain words - no need to open SpamTap. Every check stays on your iPhone.</p>
       <div class="cta">
         <a class="button store" href="https://apps.apple.com/au/search?term=SpamTap">
           <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m6 10 6 6 6-6"/><path d="M5 21h14"/></svg>
@@ -65,6 +66,97 @@
     </div>
   </section>
 
+  <section id="anywhere" class="section" aria-labelledby="anywhere-title">
+    <div class="anywhere">
+      <div class="anywhere-text">
+        <p class="tag">No need to open SpamTap</p>
+        <h2 id="anywhere-title">Works in the app you're already in</h2>
+        <p class="anywhere-lede">Double-tap the back of your iPhone and SpamTap checks the message on your screen. The answer appears over it - no copying, no pasting, no switching apps.</p>
+        <p class="works-label" id="works-label">Check messages and emails in</p>
+        <ul class="app-list" aria-labelledby="works-label">
+          <li>Messages</li>
+          <li>Mail</li>
+          <li>Gmail</li>
+          <li>Outlook</li>
+          <li>WhatsApp</li>
+          <li>Messenger</li>
+          <li>Instagram</li>
+          <li>Telegram</li>
+          <li class="more">and almost any other app</li>
+        </ul>
+        <p class="fine">SpamTap checks what's showing on the screen, so open the message first. A few protected screens that iPhone won't capture can't be checked.</p>
+      </div>
+      <div class="anywhere-demo">
+        <div class="chips" role="group" aria-label="See the answer over">
+          <button type="button" class="chip scene-chip" data-scene="0" aria-pressed="true">A text</button>
+          <button type="button" class="chip scene-chip" data-scene="1" aria-pressed="false">An email</button>
+          <button type="button" class="chip scene-chip" data-scene="2" aria-pressed="false">A chat app</button>
+        </div>
+        <div class="phone scene-phone">
+          <div class="screen">
+
+            <div class="scene" role="img" aria-label="A text message that claims to be from Linkt, with SpamTap's answer over it: Likely scam. Don't reply, tap links or pay. Link goes to linkt-au-pay.com, not linkt.com.au. Impersonates Linkt.">
+              <div class="scene-bar"><span class="avatar"></span>+61 491 570 156</div>
+              <div class="snip">
+                <div class="snip-head">
+                  <span class="mark scam"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span>
+                  <div><p class="snip-title">Likely scam</p><p class="snip-lead">Don't reply, tap links or pay.</p></div>
+                  <span class="snip-brand">SpamTap</span>
+                </div>
+                <ul class="snip-reasons"><li>Link goes to linkt-au-pay.com, not linkt.com.au</li><li>Impersonates Linkt</li></ul>
+                <p class="snip-more">+1 more in Details</p>
+                <div class="snip-actions"><span>Report</span><span class="accent">Details</span></div>
+              </div>
+              <div class="scene-body">
+                <p class="msg">Linkt: You have an unpaid toll of $2.85. Pay now at linkt-au-pay.com to avoid additional fees.</p>
+              </div>
+              <div class="scene-input"></div>
+            </div>
+
+            <div class="scene mail" hidden role="img" aria-label="An email that claims to be from CommBank, with SpamTap's answer over it: Likely scam. Don't reply, tap links or pay. Claims to be CommBank but was sent from cba-secure.xyz, not commbank.com.au. Wording is similar to known scams.">
+              <div class="scene-bar left">Inbox</div>
+              <div class="snip">
+                <div class="snip-head">
+                  <span class="mark scam"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span>
+                  <div><p class="snip-title">Likely scam</p><p class="snip-lead">Don't reply, tap links or pay.</p></div>
+                  <span class="snip-brand">SpamTap</span>
+                </div>
+                <ul class="snip-reasons"><li>Claims to be CommBank but was sent from cba-secure.xyz, not commbank.com.au</li><li>Wording is similar to known scams</li></ul>
+                <p class="snip-more">+1 more in Details</p>
+                <div class="snip-actions"><span>Report</span><span class="accent">Details</span></div>
+              </div>
+              <div class="scene-body">
+                <div class="email">
+                  <p class="email-subject">New sign-in to your account</p>
+                  <p class="email-from"><span class="avatar"></span><span><strong>CommBank</strong><small>alerts@cba-secure.xyz</small></span></p>
+                  <p class="email-text">We noticed a sign-in from a new device. Please verify your account details to keep access.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="scene chat" hidden role="img" aria-label="A chat message from an unknown number that starts Hi Mum, with SpamTap's answer over it: Likely scam. Don't reply, tap links or pay. Family member on a new number - the Hi Mum scam. Wording is similar to known scams.">
+              <div class="scene-bar"><span class="avatar"></span>+61 491 570 157</div>
+              <div class="snip">
+                <div class="snip-head">
+                  <span class="mark scam"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span>
+                  <div><p class="snip-title">Likely scam</p><p class="snip-lead">Don't reply, tap links or pay.</p></div>
+                  <span class="snip-brand">SpamTap</span>
+                </div>
+                <ul class="snip-reasons"><li>“Family member on a new number” - the Hi Mum scam</li><li>Wording is similar to known scams</li></ul>
+                <div class="snip-actions"><span>Report</span><span class="accent">Details</span></div>
+              </div>
+              <div class="scene-body">
+                <p class="msg">Hi Mum, I dropped my phone so this is my new number. Can you help me pay a bill today? I'll pay you back</p>
+              </div>
+              <div class="scene-input"></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="how" class="section" aria-labelledby="how-title">
     <h2 id="how-title" class="section-title">How it works</h2>
     <p class="section-lede">Set it up once, in about two minutes. After that it's one gesture.</p>
@@ -72,12 +164,12 @@
       <li class="card">
         <span class="step-num" aria-hidden="true">1</span>
         <h3>Open the message</h3>
-        <p>A text, an email, a WhatsApp chat - whatever looks off.</p>
+        <p>A text, an email, a WhatsApp chat - in whichever app it arrived.</p>
       </li>
       <li class="card">
         <span class="step-num" aria-hidden="true">2</span>
         <h3>Double-tap the back of your iPhone</h3>
-        <p>Back Tap or the Action Button runs Screen Scan. No copying, no switching apps.</p>
+        <p>Back Tap or the Action Button runs Screen Scan. No copying, no switching apps, no opening SpamTap.</p>
       </li>
       <li class="card">
         <span class="step-num" aria-hidden="true">3</span>
@@ -253,6 +345,10 @@
         <p>No. iPhones don't let any app read your texts or emails. SpamTap only checks what you show it - by double-tapping, pasting, sharing or scanning - and it does that on your iPhone.</p>
       </details>
       <details>
+        <summary>Which apps does it work in?</summary>
+        <p>Almost any app that shows a message on screen: Messages, Mail, Gmail, Outlook, WhatsApp, Messenger, Instagram, Telegram and more. When you double-tap, SpamTap reads what's on the screen, so it doesn't need a connection to the other app and you don't need to open SpamTap. Open the message itself first, not the inbox or chat list. A few protected screens that iPhone won't capture can't be checked.</p>
+      </details>
+      <details>
         <summary>What does Safari protection see?</summary>
         <p>It's optional. When it's on, SpamTap compares the address of each page you open with its list of look-alike patterns, on your iPhone. It doesn't read what's on the page unless you tap SpamTap in Safari to check that page, and it never saves or sends the sites you visit. iOS describes this permission in broad terms (“read and alter web pages”) because every Safari extension that acts on pages is given the same access.</p>
       </details>
@@ -314,7 +410,7 @@
     { from: "Jess", text: "Running 10 min late, grab us a table?",
       level: "safe", title: "No scam signs found", reasons: [] },
   ];
-  const chips = document.querySelectorAll(".chip");
+  const chips = document.querySelectorAll(".demo .chip");
   function show(index) {
     const s = samples[index];
     const scam = s.level === "scam";
@@ -335,6 +431,15 @@
   }
   chips.forEach(c => c.addEventListener("click", () => show(Number(c.dataset.sample))));
   show(0);
+
+  // "Works in the app you're already in": the same answer, over a text, an email and a chat.
+  const sceneChips = document.querySelectorAll(".scene-chip");
+  const scenes = document.querySelectorAll(".scene");
+  sceneChips.forEach(chip => chip.addEventListener("click", () => {
+    const index = Number(chip.dataset.scene);
+    scenes.forEach((scene, n) => { scene.hidden = n !== index; });
+    sceneChips.forEach(c => c.setAttribute("aria-pressed", String(c === chip)));
+  }));
 </script>
 </body>
 </html>
