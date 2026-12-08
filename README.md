@@ -2,10 +2,10 @@
 
 Public privacy policy and support pages for the SpamTap iPhone app:
 
-- https://spamtap.vercel.app/
-- Privacy policy: https://spamtap.vercel.app/privacy/
-- Support: https://spamtap.vercel.app/support/
-- Family mode guide: https://spamtap.vercel.app/family-setup/
+- https://scamtap.app/
+- Privacy policy: https://scamtap.app/privacy/
+- Support: https://scamtap.app/support/
+- Family mode guide: https://scamtap.app/family-setup/
 
 Plain HTML and CSS, no build step. Hosted on Vercel (project `spamtap`); deploy with
 `npx vercel deploy --prod` from this folder. The GitHub Pages copy at
